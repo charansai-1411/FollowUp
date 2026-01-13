@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge PDF Online - Free | FollowUp</title>
+    <meta name="description"
+        content="Merge multiple PDF files into one easily and securely. No file uploads, 100% client-side privacy.">
+    <link rel="icon" href="/assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/index.html" class="logo">
+                    <img src="/assets/logo.png" alt="FollowUp Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/tools/index.html">Tools</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1>Merge PDF Files</h1>
+                <p>Combine multiple PDFs into one unified document. Fast, free, and secure (files never leave your
+                    device).</p>
+
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input" multiple accept="application/pdf">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📄</div>
+                        <h3>Select PDF files</h3>
+                        <p>or drag and drop them here</p>
+                        <button class="btn btn-primary">Select Files</button>
+                    </div>
+                </div>
+
+                <div id="fileList" class="file-list hidden">
+                    <!-- Files will be added here -->
+                </div>
+
+                <div class="action-area">
+                    <button id="mergeBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select at least 2
+                        PDFs</button>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <a href="/tools/index.html">← Back to Tools</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" style="background-color: #f9f9f9; padding: 2rem 0;">
+            <div class="container" style="text-align: center; max-width: 800px;">
+                <h2>How it works?</h2>
+                <p style="text-align: left; margin-top: 1rem;">
+                    <strong>1. Select files:</strong> Click "Select PDF files" or drag them into the box.<br>
+                    <strong>2. Reorder:</strong> Drag and drop files in the list to change their order.<br>
+                    <strong>3. Merge:</strong> Click the "Merge PDF" button to combine them.<br>
+                    <strong>4. Download:</strong> Your file is processed instantly in your browser.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 FollowUp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <!-- Tool Logic -->
+    <script src="/tools/tools.js"></script>
+</body>
+
+</html>
