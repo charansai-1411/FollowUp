@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split PDF Online - Free | FollowUp</title>
+    <meta name="description"
+        content="Split PDF files into individual pages or extract specific pages. Free, fast and secure.">
+    <link rel="icon" href="/assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
+</head>
+
+<body data-tool="split">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/index.html" class="logo">
+                    <img src="/assets/logo.png" alt="FollowUp Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/tools/index.html">Tools</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1>Split PDF File</h1>
+                <p>Extract pages from your PDF or save each page as a separate PDF.</p>
+
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input" accept="application/pdf">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">✂️</div>
+                        <h3>Select PDF file</h3>
+                        <p>or drag and drop it here</p>
+                        <button class="btn btn-primary">Select File</button>
+                    </div>
+                </div>
+
+                <div id="fileList" class="file-list hidden"></div>
+
+                <div id="optionsPanel" class="options-panel hidden">
+                    <h3>Split Options</h3>
+                    <p>Split into individual pages (every page becomes a file).</p>
+                    <!-- Future: Add range input here -->
+                </div>
+
+                <div class="action-area">
+                    <button id="actionBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select a PDF</button>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <a href="/tools/index.html">← Back to Tools</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 FollowUp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="https://unpkg.com/jszip@3.10.1/dist/jszip.min.js"></script> <!-- Needed for zipping multiple files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+    <script src="/tools/tools.js"></script>
+</body>
+
+</html>

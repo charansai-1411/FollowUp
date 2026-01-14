@@ -1,16 +1,85 @@
 /* tools.css */
+
+/* --- Grid Layout --- */
+.tools-hero {
+    text-align: center;
+    padding: 3rem 1rem 1rem;
+    background-color: #f8fafc;
+}
+
+.tools-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.tools-hero p {
+    font-size: 1.2rem;
+    color: #64748b;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem 0;
+}
+
+.tool-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    /* Subtle shadow */
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-color: #6366f1;
+    /* Primary color */
+}
+
+.tool-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.tool-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.tool-card p {
+    font-size: 0.95rem;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+/* --- Tool Interface (Shared) --- */
 .tool-container {
-    max-width: 800px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 2rem 1rem;
     text-align: center;
 }
 
 .drop-zone {
-    border: 2px dashed #ccc;
-    border-radius: 10px;
-    padding: 3rem 2rem;
-    background-color: #f9f9f9;
+    border: 2px dashed #cbd5e1;
+    border-radius: 16px;
+    padding: 4rem 2rem;
+    background-color: #f8fafc;
     cursor: pointer;
     transition: all 0.3s ease;
     margin-bottom: 2rem;
@@ -20,7 +89,7 @@
 .drop-zone:hover,
 .drop-zone.dragover {
     background-color: #eef2ff;
-    border-color: #4f46e5;
+    border-color: #6366f1;
 }
 
 .drop-zone h3 {
@@ -48,7 +117,7 @@
     margin-bottom: 2rem;
     background: white;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
     overflow: hidden;
 }
 
@@ -57,7 +126,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 1rem;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #f1f5f9;
     background: #fff;
     cursor: grab;
     transition: background 0.2s;
@@ -71,15 +140,10 @@
     background-color: #f8fafc;
 }
 
-.file-item.dragging {
-    opacity: 0.5;
-    background: #f0f0f0;
-}
-
 .file-info {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
 
 .file-icon {
@@ -98,7 +162,7 @@
     color: #ef4444;
     cursor: pointer;
     font-size: 1.2rem;
-    padding: 5px;
+    padding: 8px;
     border-radius: 50%;
     transition: background 0.2s;
     display: flex;
@@ -137,16 +201,35 @@
 }
 
 .btn-large {
-    font-size: 1.2rem;
-    padding: 1rem 3rem;
-    min-width: 200px;
+    font-size: 1.25rem;
+    padding: 1.25rem 3rem;
+    min-width: 240px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    border-radius: 8px;
 }
 
 .btn-disabled {
-    background-color: #ccc;
+    background-color: #cbd5e1;
     cursor: not-allowed;
     transform: none !important;
+}
+
+/* Split Tool Specifics (Placeholder UI) */
+.range-input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.options-panel {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+    text-align: left;
 }

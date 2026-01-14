@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit PDF - Free Online PDF Editor | FollowUp</title>
+    <link rel="icon" href="/assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
+</head>
+
+<body data-tool="edit-pdf">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/index.html" class="logo"><img src="/assets/logo.png" alt="FollowUp Logo"></a>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/tools/index.html">Tools</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1>Edit PDF</h1>
+                <p>Add text, shapes and images to your PDF files.</p>
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input" accept="application/pdf">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">✏️</div>
+                        <h3>Select PDF file</h3>
+                        <button class="btn btn-primary">Select File</button>
+                    </div>
+                </div>
+
+                <div id="optionsPanel" class="options-panel hidden"
+                    style="margin-bottom: 2rem; text-align: left; background: #fff; padding: 1.5rem; border-radius: 8px; border: 1px solid #eee;">
+                    <label for="watermarkText" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Text to
+                        Add (Watermark):</label>
+                    <input type="text" id="watermarkText" placeholder="Confidential"
+                        style="width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 4px;">
+                </div>
+
+                <div id="fileList" class="file-list hidden"></div>
+                <!-- Editor Canvas would go here in full implementation -->
+                <div class="action-area">
+                    <button id="actionBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select a PDF</button>
+                </div>
+                <div style="margin-top: 2rem;"><a href="/tools/index.html">← Back to Tools</a></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 FollowUp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="/tools/tools.js"></script>
+</body>
+
+</html>

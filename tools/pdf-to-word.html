@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF to Word Converter - Free | FollowUp</title>
+    <link rel="icon" href="/assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
+</head>
+
+<body data-tool="pdf-to-word">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/index.html" class="logo"><img src="/assets/logo.png" alt="FollowUp Logo"></a>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/tools/index.html">Tools</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1>PDF to Word Converter</h1>
+                <p>Convert your PDF to WORD documents with incredible accuracy.</p>
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input" accept="application/pdf">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📝</div>
+                        <h3>Select PDF file</h3>
+                        <button class="btn btn-primary">Select File</button>
+                    </div>
+                </div>
+                <div id="fileList" class="file-list hidden"></div>
+                <div class="action-area">
+                    <button id="actionBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select a PDF</button>
+                </div>
+                <div style="margin-top: 2rem;"><a href="/tools/index.html">← Back to Tools</a></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 FollowUp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="/tools/tools.js"></script>
+</body>
+
+</html>

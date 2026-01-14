@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Tools | FollowUp</title>
+    <link rel="icon" href="/assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
+</head>
+<!-- This generic template handles other tools like PPT/Excel -->
+
+<body data-tool="generic-conversion">
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/index.html" class="logo"><img src="/assets/logo.png" alt="FollowUp Logo"></a>
+                <ul class="nav-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/tools/index.html">Tools</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1 id="pageTitle">PDF Tool</h1>
+                <p id="pageDesc">Convert your files instantly.</p>
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">📂</div>
+                        <h3>Select File</h3>
+                        <button class="btn btn-primary">Select File</button>
+                    </div>
+                </div>
+                <!-- Dynamic Content handled by JS -->
+                <div id="fileList" class="file-list hidden"></div>
+                <div class="action-area">
+                    <button id="actionBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select a
+                        File</button>
+                </div>
+                <div style="margin-top: 2rem;"><a href="/tools/index.html">← Back to Tools</a></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 FollowUp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="/tools/tools.js"></script>
+    <script>
+        // Simple script to set title based on URL for these generic pages
+        // If we want specific pages we can duplicate, but this saves time
+        const path = window.location.pathname;
+        if (path.includes('powerpoint')) {
+            if (path.includes('pdf-to')) {
+                document.title = "PDF to PowerPoint - FollowUp";
+                document.getElementById('pageTitle').textContent = "PDF to PowerPoint";
+                document.getElementById('pageDesc').textContent = "Convert PDF to PPT/PPTX slides.";
+                document.body.setAttribute('data-tool', 'pdf-to-powerpoint');
+            } else {
+                document.title = "PowerPoint to PDF - FollowUp";
+                document.getElementById('pageTitle').textContent = "PowerPoint to PDF";
+                document.getElementById('pageDesc').textContent = "Convert PPT/PPTX to PDF document.";
+                document.body.setAttribute('data-tool', 'powerpoint-to-pdf');
+            }
+        } else if (path.includes('excel')) {
+            if (path.includes('pdf-to')) {
+                document.title = "PDF to Excel - FollowUp";
+                document.getElementById('pageTitle').textContent = "PDF to Excel";
+                document.getElementById('pageDesc').textContent = "Convert PDF to Excel spreadsheets.";
+                document.body.setAttribute('data-tool', 'pdf-to-excel');
+            } else {
+                document.title = "Excel to PDF - FollowUp";
+                document.getElementById('pageTitle').textContent = "Excel to PDF";
+                document.getElementById('pageDesc').textContent = "Convert Excel spreadsheets to PDF.";
+                document.body.setAttribute('data-tool', 'excel-to-pdf');
+            }
+        }
+    </script>
+</body>
+
+</html>

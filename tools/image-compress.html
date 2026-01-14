@@ -4,18 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Compress - FollowUp Tools</title>
+    <title>Compress Image - Free Online Tool | FollowUp</title>
+    <meta name="description" content="Compress JPG, PNG or GIF images with the best quality and compression.">
     <link rel="icon" href="/assets/favicon.png" type="image/png">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/tools/tools.css">
 </head>
 
-<body>
+<body data-tool="compress-image">
     <header>
         <div class="container">
             <nav>
-                <a href="/index.html" class="logo">
-                    <img src="/assets/logo.png" alt="FollowUp Logo">
-                </a>
+                <a href="/index.html" class="logo"><img src="/assets/logo.png" alt="FollowUp Logo"></a>
                 <ul class="nav-links">
                     <li><a href="/index.html">Home</a></li>
                     <li><a href="/tools/index.html">Tools</a></li>
@@ -24,19 +24,29 @@
             </nav>
         </div>
     </header>
-
     <main>
-        <section class="hero">
-            <div class="container">
-                <h1>Image Compress Tool</h1>
-                <p>Compress your images without losing quality. (Tool coming soon)</p>
-                <div style="margin-top: 2rem;">
-                    <a href="/tools/index.html">← Back to Tools</a>
+        <section class="hero" style="min-height: 80vh; padding-top: 4rem;">
+            <div class="tool-container">
+                <h1>Compress Image</h1>
+                <p>Reduce image file size while maintaining the best quality.</p>
+                <div id="dropZone" class="drop-zone">
+                    <input type="file" id="fileInput" class="file-input"
+                        accept="image/png, image/jpeg, image/jpg, image/webp">
+                    <div class="drop-content">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🖼️</div>
+                        <h3>Select Images</h3>
+                        <button class="btn btn-primary">Select Images</button>
+                    </div>
                 </div>
+                <div id="fileList" class="file-list hidden"></div>
+                <div class="action-area">
+                    <button id="actionBtn" class="btn btn-primary btn-large btn-disabled" disabled>Select
+                        Images</button>
+                </div>
+                <div style="margin-top: 2rem;"><a href="/tools/index.html">← Back to Tools</a></div>
             </div>
         </section>
     </main>
-
     <footer>
         <div class="container">
             <div class="copyright">
@@ -44,6 +54,7 @@
             </div>
         </div>
     </footer>
+    <script src="/tools/tools.js"></script>
 </body>
 
 </html>
